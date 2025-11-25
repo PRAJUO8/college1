@@ -1,0 +1,27 @@
+Microsoft Windows [Version 10.0.26100.7171]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\prajw>mkdir typescript
+A subdirectory or file typescript already exists.
+
+C:\Users\prajw>cd typescript
+
+C:\Users\prajw\typescript>npm install typescript--save-dev
+npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/typescript--save-dev - Not found
+npm error 404
+npm error 404  The requested resource 'typescript--save-dev@*' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: C:\Users\prajw\AppData\Local\npm-cache\_logs\2025-11-25T01_45_18_986Z-debug-0.log
+
+C:\Users\prajw\typescript>npm install typescript --save-dev
+
+up to date, audited 2 packages in 3s
+
+found 0 vulnerabilities
+
+C:\Users\prajw\typescript>
+
+
